@@ -14,10 +14,22 @@ No início da história, Jacques Saunière, curador do Museu do Louvre, é assas
 
 A criptógrafa Sophie Neveu percebe que os números pertencem à sequência de Fibonacci, mas estão fora de ordem. Essa descoberta é uma das primeiras pistas para solucionar o mistério do assassinato.
 
-A cena no capítulo 11
-Quando Sophie chega à cena do crime sem autorização, o capitão Bezu Fache reage com incredulidade e fúria à ideia de que o código deixado por Saunière possa ser uma simples "brincadeira numérica". Sophie explica que o código é simples demais, a ponto de ser absurdo, e que Saunière sabia que seria decifrado de imediato. Ela entrega a Fache um papel com a solução: os números em ordem correta, 1-1-2-3-5-8-13-21, que formam a sequência de Fibonacci.
+Texto: 
 
-Por que a sequência de Fibonacci?
-É uma progressão em que cada termo é igual à soma dos dois anteriores (1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13, 8+13=21...). Na obra, uma ideia matemática simples funciona como a chave de um enigma, mostrando como a matemática pode ser usada como ferramenta narrativa em um romance de suspense.
-
-Observação: a cena foi resumida com palavras próprias, sem reproduzir o trecho original do livro.
+Une plaisanterie numérique? - Bezu Fache estava lívido, a olhar,
+incrédulo e furioso, para Sophie Neveu. Uma brincadeira numérica? 
+A sua opinião profissional sobre o código do conservador Saunière é
+que se trata de uma brincadeira matemática?
+Fache não conseguia compreender a ousadia daquela mulher. Não
+só acabava de aparecer ali sem autorização, como estava agora a
+tentar convencê-lo de que Saunière, nos momentos finais da sua vida,
+se lembrara de deixar-lhes uma charada numérica.- Este código - explicou rapidamente Sophie, em francês é simplista
+ao ponto da absurdidade. Monsieur Saunière deve ter sabido que o
+decifraríamos imediatamente. - Tirou um pedaço de papel do bolso do
+camisolão e estendeu-o a Fache. - Aqui tem a solução.
+Fache olhou para o papel.
+1-1-2-3-5-8-13-21
+...
+É a sequência Fibonacci - continuou ela, apontando para o pedaço
+de papel que Fache continuava a segurar. - Uma progressão em que
+cada termo é igual à soma dos dois que o antecedem.
